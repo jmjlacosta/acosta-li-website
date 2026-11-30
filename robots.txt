@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://acostali.com/sitemap.xml
+Sitemap: https://acosta-li.com/sitemap.xml

@@ -253,3 +253,21 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--rust);outline-offset:
 .writing{border:2px dashed rgba(94,88,78,.4);border-radius:26px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
 .writing h3{font-family:var(--display);font-variation-settings:"SOFT" 100,"WONK" 1;font-size:2rem;color:var(--rust);margin-bottom:10px}
 @media (max-width:860px){.writing{grid-template-columns:1fr;padding:26px}}
+
+/* ============================================================
+   Hand-printed template layer. Nothing here depicts content:
+   the painted mural behind page heads and tape on any .print.
+   ============================================================ */
+.mural{background:url(art/mural-wall.webp) right center/auto 100% no-repeat;-webkit-mask-image:linear-gradient(to right,transparent 25%,#000 60%);mask-image:linear-gradient(to right,transparent 25%,#000 60%)}
+.page-head .mural{background-size:auto 108%;background-position:right max(-260px,calc(50% - 900px)) top 10%;-webkit-mask-image:linear-gradient(to right,transparent 55%,#000 82%);mask-image:linear-gradient(to right,transparent 55%,#000 82%)}
+@media (max-width:1100px){.page-head .mural{background-position:right -300px top 10%;opacity:.7}}
+@media (max-width:860px){.hero .mural{display:none}}
+
+/* torn tape on any print: two strips, alternated so neighbouring prints differ */
+.print::before,.print::after{content:"";position:absolute;z-index:3;width:108px;height:108px;background:center/contain no-repeat;pointer-events:none}
+.print::before{background-image:url(art/tape-2.webp);top:-38px;left:-34px}
+.print::after{background-image:url(art/tape-3.webp);top:-36px;right:-30px;transform:scaleX(-1)}
+.print:nth-of-type(2n)::before{background-image:url(art/tape-4.webp)}
+.print:nth-of-type(2n)::after{background-image:url(art/tape-1.webp)}
+/* hero: keep the mural off the text column however long the intro gets */
+.hero .mural{-webkit-mask-image:linear-gradient(to right,transparent 48%,#000 72%);mask-image:linear-gradient(to right,transparent 48%,#000 72%)}

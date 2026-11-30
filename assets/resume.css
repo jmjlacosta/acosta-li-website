@@ -27,7 +27,7 @@
 
 @media print{
   @page{margin:11mm}
-  .nav,.foot,.resume-actions,.skip{display:none!important}
+  .nav,.foot,.resume-actions,.skip,.lights,.mural{display:none!important}
   body{background:#fff;color:#000;font-size:9pt;line-height:1.32}
   .resume-head{padding:0}.resume-head h1{font-size:22pt}.resume-contact{color:#333;font-size:8pt;margin-top:4pt;gap:3pt 12pt}.resume-contact a{border:0}
   .resume-body{padding:8pt 0 0;max-width:none}.r-section{margin:0 0 9pt}
